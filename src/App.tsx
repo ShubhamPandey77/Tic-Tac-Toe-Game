@@ -1,14 +1,11 @@
-import Player from "./Components/Board"
+import Routers from "./routers/board.routers";
 
 function App() {
-
-
   return (
     <>
-     <Player/>
-   
+      <Routers />
     </>
-  )
+  );
 }
 
-export default App
+export default App;
